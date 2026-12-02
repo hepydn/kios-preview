@@ -1,6 +1,6 @@
 // ========== CONFIG ==========
-// WhatsApp del studio: cursos, cupos y reservas
-const WHATSAPP_STUDIO = '584242256294';
+// WhatsApp del studio (0212-7623634): cursos, citas, reservas y alquiler
+const WHATSAPP_STUDIO = '582127623634';
 // Pega aquí el ID del Pixel de Meta para activar la medición
 const META_PIXEL_ID = '';
 

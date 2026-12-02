@@ -346,3 +346,28 @@ h1 em { font-style: italic; color: var(--magenta); }
   .doors-wrap { padding-bottom: 3.5rem; }
   .footer__accounts { flex-direction: column; align-items: center; text-align: center; }
 }
+
+/* ========== CONTACTO: VARIOS WHATSAPP ========== */
+.contact__list .wa-line { margin-top: .45rem; }
+.contact__list .wa-line a { font-weight: 600; color: var(--texto); }
+.contact__list .wa-line a:hover { color: var(--magenta); }
+
+/* ========== ACADEMIA: DETALLE DE CADA CURSO ========== */
+.split--rev .split__media { order: 2; }
+.course-more { display: grid; grid-template-columns: 1fr 1.15fr; gap: 1.8rem; margin-top: 3.5rem; }
+.course-more__col { min-width: 0; background: #fff; border: 1px solid var(--borde); border-radius: var(--radius); padding: 2rem; }
+.course-more__col h3 { margin-bottom: 1.2rem; }
+.course-more__col h3 i { color: var(--magenta); font-size: 1.05rem; margin-right: .5rem; }
+.course-more .kit { margin-bottom: 0; }
+.section--blush .course__prices div { background: #fff; }
+.topics { counter-reset: tema; display: grid; gap: .65rem; list-style: none; }
+.topics li { counter-increment: tema; display: flex; gap: .8rem; font-size: .88rem; }
+.topics li::before { content: counter(tema, decimal-leading-zero); font-family: var(--font-title); font-weight: 700; color: var(--magenta); min-width: 1.6rem; }
+@media (max-width: 900px) {
+  .split--rev .split__media { order: 0; }
+  .course-more { grid-template-columns: minmax(0, 1fr); margin-top: 2.2rem; }
+  .split { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .course-more__col { padding: 1.4rem; }
+}
